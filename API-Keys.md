@@ -12,7 +12,7 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
 * Flickr API Key (flickr_api) - Create a Flickr account [here](https://www.flickr.com/signup). Apply for an API key [here](https://www.flickr.com/services/apps/create/apply/) and select "APPLY FOR A NON-COMMERCIAL KEY". Enter the name of your application. Enter a description of what you are building. Check the "I acknowledge that Flickr members own all rights to their content, and that it’s my responsibility to make sure that my project does not contravene those rights." disclaimer. Read the Flickr API Terms of Use. Check the "I agree to comply with the Flickr API Terms of Use." box. There will be a 32 character "Key" and a 16 character "Secret". Recon-ng uses the "Key" only.
 
-* FullContact API Key (fullcontact_api) - TBD
+* FullContact API Key (fullcontact_api) - Create a FullContact account [here](https://dashboard.fullcontact.com/consents)
 
 * Google API Key (google_api) - Create an API Project [here](https://console.developers.google.com/apis/dashboard). The API key will be available in the Credentials section of the API Manager console. Be sure to [enable the relevant APIs](https://support.google.com/googleapi/answer/6158841?hl=en&ref_topic=7013279).
 
