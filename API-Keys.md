@@ -6,9 +6,9 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
 * BuiltWith API Key (builtwith_api) - Sign up for a free account [here](http://api.builtwith.com/). Sign in to the application. The API key will be available in the upper right hand portion of the screen.
 
-* Censys API Key (censysio_id) - TBD
+* Censys API Key (censysio_id) - Sign up for free (rate limited) [here](https://censys.io/register) and then view API information [here](https://censys.io/account/api).
 
-* Censys API Secret (censysio_secret) - TBD
+* Censys API Secret (censysio_secret) - See Censys API Key (above).
 
 * Flickr API Key (flickr_api) - Create a Flickr account [here](https://www.flickr.com/signup). Apply for an API key [here](https://www.flickr.com/services/apps/create/apply/) and select "APPLY FOR A NON-COMMERCIAL KEY". Enter the name of your application. Enter a description of what you are building. Check the "I acknowledge that Flickr members own all rights to their content, and that it’s my responsibility to make sure that my project does not contravene those rights." disclaimer. Read the Flickr API Terms of Use. Check the "I agree to comply with the Flickr API Terms of Use." box. There will be a 32 character "Key" and a 16 character "Secret". Recon-ng uses the "Key" only.
 
