@@ -21,7 +21,7 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
 * Google Custom Search Engine (CSE) ID (google_cse) - Create a CSE [here](http://www.google.com/cse/all). The CSE ID will be available in the CSE management console. Read [here](http://support.google.com/customsearch/bin/answer.py?hl=en&answer=2631040) for guidance on configuring the CSE to search the entire web. Otherwise, the CSE will be restricted to only searching domains specified within the CSE management console. This will drastically effect the results of any module which leverages the CSE.
 
-* Github API Key (github_api) - TBD
+* Github API Key (github_api) - "Go here (login if necessary, then click the link). Click "Generate new token" in the top right corner. You don't need to give the token any permissions (and I recommend that you don't), just click "Generate Token". You will be shown the token" (copied from https://github.com/Raikia/Recon-NG-API-Key-Creation/blob/master/README-v4.8.3.md)
 
 * Hashes.org API Key (hashes_api) - TBD
 
