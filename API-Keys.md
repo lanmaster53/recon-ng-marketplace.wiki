@@ -23,7 +23,7 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
 * Github API Key (github_api) - "Go [here](https://github.com/settings/tokens/new) (login if necessary, then click the link). Click "Generate new token" in the top right corner. You don't need to give the token any permissions (and I recommend that you don't), just click "Generate Token". You will be shown the token" (copied from https://github.com/Raikia/Recon-NG-API-Key-Creation/blob/master/README-v4.8.3.md)
 
-* Hashes.org API Key (hashes_api) - Register [here](https://hashes.org/register.php). Confirm your account via email link. Login with your new account, then click [here](https://hashes.org/settings.php). Your API key should be listed.
+* Hashes.org API Key (hashes_api) - "Register [here](https://hashes.org/register.php). Confirm your account via email link. Login with your new account, then click [here](https://hashes.org/settings.php). Your API key should be listed." - copied from https://github.com/Raikia/Recon-NG-API-Key-Creation/blob/master/README-v4.8.3.md
 
 * IPInfoDB API Key (ipinfodb_api) - Create a free account [here](http://ipinfodb.com/register.php). Log in to the application [here](http://ipinfodb.com/login.php). The API key will be available on the "Account" tab.
 
