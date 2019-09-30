@@ -41,4 +41,4 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
 * Twitter Consumer Secret (twitter_secret) - The Consumer secret will be available on the application management page for the application created above.
 
-* virustotal_api (If using a branch with it) - Go [here](https://www.virustotal.com/) and click "Join our community" in the top right. Active the account via email, then login. Click your username in the top right, then click "My API Key". The API key will be shown. A "public" API will be sufficient. - Copied from https://github.com/Raikia/Recon-NG-API-Key-Creation/blob/master/README-v4.8.3.md
+* virustotal_api (If using a branch with it) - Go [here](https://www.virustotal.com/gui/join-us). Active the account via email, then login. Click your username in the top right, then click "My API Key". The API key will be shown. A "public" API will be sufficient. - Based on https://github.com/Raikia/Recon-NG-API-Key-Creation/blob/master/README-v4.8.3.md
