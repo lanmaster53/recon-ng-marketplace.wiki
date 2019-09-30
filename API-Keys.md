@@ -35,6 +35,8 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
 * PwnedList Secret (pwnedlist_secret) - Contact [PwnedList](https://pwnedlist.com/contact) directly regarding API access.
 
+* Name ch_k ($) - Create and Account and sign in [here](https://namechk.com/developers)
+
 * Shodan API Key (shodan_api) - Create an account or sign in to Shodan using one of the many options available [here](http://www.shodanhq.com/). The API key will be available on the right side of the screen. An upgraded account is required to access advanced search features.
 
 * Twitter Consumer Key (twitter_api) - Create an application [here](https://dev.twitter.com/apps). The Consumer key will be available on the application management page.
