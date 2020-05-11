@@ -18,6 +18,7 @@ Many modules require credentials (API keys, OAuth access tokens, etc.) for acces
 
     * YouTube Data API
     * Custom Search API
+    * Maps JavaScript API
 
 * Google Custom Search Engine (CSE) ID (google_cse) - Create a CSE [here](http://www.google.com/cse/all). The CSE ID will be available in the CSE management console. Read [here](http://support.google.com/customsearch/bin/answer.py?hl=en&answer=2631040) for guidance on configuring the CSE to search the entire web. Otherwise, the CSE will be restricted to only searching domains specified within the CSE management console. This will drastically effect the results of any module which leverages the CSE.
 
